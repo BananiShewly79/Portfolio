@@ -6,12 +6,12 @@ Personal portfolio website for **Banani Shewly** — **Python & Machine Learning
 
 ## Overview
 
-This portfolio presents Banani Shewly's professional profile, technical skills, work experience, academic credentials, and software/analytics projects in a responsive single-page layout with smooth scroll-reveal animations and interactive navigation.
+This portfolio presents Banani Shewly's professional profile, technical skills, work experience, academic credentials, and software/analytics projects in a dark **Midnight Obsidian & Royal Violet** theme (`#11071F` / `#1A0B2E` / `#7127BA` / `#A362FF`) with scroll-driven animations, interactive hover effects, and responsive navigation.
 
 ### Portfolio Sections
 
-1. **Navigation Bar & Mobile Drawer**
-   - Fixed glassmorphic header with quick section links (`About`, `Skills`, `Experience`, `Education`, `Projects`, `Contact`).
+1. **Navigation Bar, Scroll Progress & Mobile Drawer**
+   - Fixed glassmorphic header with monogram badge, active section scrollspy (`About`, `Skills`, `Experience`, `Education`, `Projects`, `Contact`), and a real-time top scroll progress bar.
    - Accessible mobile hamburger menu (`aria-label`, `aria-expanded`) with backdrop overlay.
 2. **Hero Section**
    - Professional circular portrait (`/profile.jpg`) framed with animated gradient rings and floating domain badges.
@@ -37,11 +37,11 @@ This portfolio presents Banani Shewly's professional profile, technical skills, 
    - **Bachelor of Technology in Computer Science and Engineering** — Greater Kolkata College of Engineering and Management (`MAKAUT`, `2019 – 2022`, `CGPA: 9.20`)
    - **Diploma in Computer Science and Technology** — South Calcutta Polytechnic (`WBSCTE`, `2016 – 2019`, `78.46%`)
 7. **Featured Projects**
-   - **Intelligent Business Performance & Profitability Analytics Platform** — End-to-end retail BI & predictive analytics platform analyzing `51,290` Global Superstore transactions (`$12.64M` revenue) with a Python ETL pipeline, `SQLite` Star Schema warehouse, 8-tier RFM segmentation, chronological `SARIMA` revenue forecasting (`9.51% MAPE`), `Random Forest` loss-risk classification (`0.979 ROC-AUC`), a 3-page `Power BI` dashboard, and a 6-page `Streamlit` web app ([View Repository](https://github.com/BananiShewly79/Intelligent-Business-Performance-Analytics)).
+   - **Intelligent Business Performance & Profitability Analytics Platform** — Asymmetric featured showcase pairing a frosted-glass overview and `Platform Telemetry` KPI panel (`51,290` Global Superstore transactions, `$12.64M` revenue, `SARIMA` `9.51% MAPE`, `Random Forest` `0.979 ROC-AUC`, `SQLite` Star Schema warehouse) with a Python ETL pipeline, 8-tier RFM segmentation, a 3-page `Power BI` dashboard, and a 6-page `Streamlit` web app ([View Repository](https://github.com/BananiShewly79/Intelligent-Business-Performance-Analytics)).
    - **Library Management System** — B.Tech `PHP` & `MySQL` web application (`15 Days`) for managing library records.
    - **Car Rental System** — Diploma software project (`10 Days`) developed at South Calcutta Polytechnic.
 8. **Contact**
-   - Direct email (`mailto:`) and telephone (`tel:`) cards alongside a contact message form UI.
+   - Direct email (`mailto:`) and telephone (`tel:`) cards alongside a contact form wired to `mailto:bananishewly@gmail.com`.
 
 ---
 
@@ -50,7 +50,7 @@ This portfolio presents Banani Shewly's professional profile, technical skills, 
 - **Framework:** Next.js `^14.2.35` (App Router)
 - **UI Library:** React `^18.3.1`, React DOM `^18.3.1`
 - **Language:** TypeScript `^5`
-- **Styling:** Custom CSS3 (`src/app/globals.css`) with CSS custom properties, keyframe animations, Google Fonts (`Inter`, `Outfit`, `Dancing Script`), and responsive media queries (`960px`, `640px`, `480px`, `380px`)
+- **Styling & Motion:** Custom CSS3 (`src/app/globals.css`) with CSS variables (`#11071F`–`#A362FF`), directional scroll reveals (`IntersectionObserver`), dynamic timeline fill, specular card hover sweeps, `Plus Jakarta Sans` & `Poppins` fonts (`next/font/google`), and responsive breakpoints (`960px`, `640px`)
 - **Linting:** ESLint `^9` (`eslint-config-next`)
 
 ---
