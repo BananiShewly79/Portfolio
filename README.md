@@ -1,36 +1,123 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Banani Shewly — Developer & Machine Learning Portfolio
+
+Personal portfolio website for **Banani Shewly** — **Python & Machine Learning Developer, Data Analyst, and Team Leader** based in Baruipur, West Bengal, India. Built with **Next.js 14 (App Router)**, **React 18**, **TypeScript**, and custom responsive CSS.
+
+---
+
+## Overview
+
+This portfolio presents Banani Shewly's professional profile, technical skills, work experience, academic credentials, and software/analytics projects in a responsive single-page layout with smooth scroll-reveal animations and interactive navigation.
+
+### Portfolio Sections
+
+1. **Navigation Bar & Mobile Drawer**
+   - Fixed glassmorphic header with quick section links (`About`, `Skills`, `Experience`, `Education`, `Projects`, `Contact`).
+   - Accessible mobile hamburger menu (`aria-label`, `aria-expanded`) with backdrop overlay.
+2. **Hero Section**
+   - Professional circular portrait (`/profile.jpg`) framed with animated gradient rings and floating domain badges.
+   - Role summary (`Python & Machine Learning Developer · Team Leader`), availability indicator, CTA buttons (`Get In Touch`, `View Experience`), and key metrics (`4+` Years Exp., `3` Companies, `8+` Tech Skills, `9.20` B.Tech CGPA).
+3. **About Me**
+   - Personal career statement, location (`Baruipur, West Bengal, India`), contact details, and spoken languages (`English`, `Bengali`, `Hindi`).
+   - Four highlight cards covering current leadership at **Assurex e-Consultants**, Python & ML engineering, data/BI analytics, and academic honors.
+4. **Technical Skills**
+   - Six animated skill cards with scroll-triggered progress bars (`IntersectionObserver`):
+     - **Python Programming** (`Data Analysis`, `Predictive Modeling`, `Pandas`, `Automation`)
+     - **Machine Learning** (`Classification`, `Regression`, `Feature Engineering`, `Model Evaluation`)
+     - **PHP & Java** (`PHP`, `Server-Side Dev`, `Java`, `Web Applications`)
+     - **Web Development** (`HTML`, `CSS`, `JavaScript`, `Interface Prototyping`)
+     - **Databases & SQL** (`SQL`, `MySQL`, `SQLite`, `Star Schema`)
+     - **Data Analysis & BI** (`R (RStudio)`, `Power BI`, `Tableau`, `SPSS`)
+   - Additional competency pills (`Microsoft Excel`, `R (RStudio)`, `Power BI`, `Tableau`, `SPSS`, `Streamlit`, `Scikit-Learn`, `Technical Report Review`, `Quality Assurance`).
+5. **Professional Experience**
+   - Interactive vertical timeline detailing roles and responsibilities:
+     - **Team Leader — Assurex e-Consultants** (`4 September 2023 – Present`)
+     - **Team Leader — Royal Content Research and Services** (`11 Months`)
+     - **Trainee Developer — Comval IT Solutions** (`7 Months`)
+6. **Education**
+   - **Bachelor of Technology in Computer Science and Engineering** — Greater Kolkata College of Engineering and Management (`MAKAUT`, `2019 – 2022`, `CGPA: 9.20`)
+   - **Diploma in Computer Science and Technology** — South Calcutta Polytechnic (`WBSCTE`, `2016 – 2019`, `78.46%`)
+7. **Featured Projects**
+   - **Intelligent Business Performance & Profitability Analytics Platform** — End-to-end retail BI & predictive analytics platform analyzing `51,290` Global Superstore transactions (`$12.64M` revenue) with a Python ETL pipeline, `SQLite` Star Schema warehouse, 8-tier RFM segmentation, chronological `SARIMA` revenue forecasting (`9.51% MAPE`), `Random Forest` loss-risk classification (`0.979 ROC-AUC`), a 3-page `Power BI` dashboard, and a 6-page `Streamlit` web app ([View Repository](https://github.com/BananiShewly79/Intelligent-Business-Performance-Analytics)).
+   - **Library Management System** — B.Tech `PHP` & `MySQL` web application (`15 Days`) for managing library records.
+   - **Car Rental System** — Diploma software project (`10 Days`) developed at South Calcutta Polytechnic.
+8. **Contact**
+   - Direct email (`mailto:`) and telephone (`tel:`) cards alongside a contact message form UI.
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js `^14.2.35` (App Router)
+- **UI Library:** React `^18.3.1`, React DOM `^18.3.1`
+- **Language:** TypeScript `^5`
+- **Styling:** Custom CSS3 (`src/app/globals.css`) with CSS custom properties, keyframe animations, Google Fonts (`Inter`, `Outfit`, `Dancing Script`), and responsive media queries (`960px`, `640px`, `480px`, `380px`)
+- **Linting:** ESLint `^9` (`eslint-config-next`)
+
+---
+
+## Project Structure
+
+```text
+Portfolio/
+├── public/
+│   ├── profile.jpg          # Hero section portrait image
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── next.svg
+│   ├── vercel.svg
+│   └── window.svg
+├── src/
+│   └── app/
+│       ├── favicon.ico      # Application favicon
+│       ├── globals.css      # Theme tokens, animations, and responsive styles
+│       ├── layout.tsx       # Root layout, SEO metadata, and OpenGraph config
+│       └── page.tsx         # Portfolio sections, data, and scroll-reveal hooks
+├── eslint.config.mjs        # ESLint configuration
+├── next.config.js           # Next.js configuration
+├── package.json             # Dependencies and npm scripts
+├── tsconfig.json            # TypeScript compiler configuration
+└── README.md
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js `18+` (recommended `20+`)
+- npm
+
+### Installation & Local Development
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/BananiShewly79/Portfolio.git
+cd Portfolio
+
+# 2. Install dependencies
+npm install
+
+# 3. Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the Next.js development server |
+| `npm run build` | Creates an optimized production build |
+| `npm run start` | Runs the compiled production server |
+| `npm run lint` | Runs ESLint checks across the codebase |
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Name:** Banani Shewly
+- **Email:** [bananishewly@gmail.com](mailto:bananishewly@gmail.com)
+- **Location:** Baruipur, West Bengal, India
+- **Featured Project:** [Intelligent Business Performance Analytics](https://github.com/BananiShewly79/Intelligent-Business-Performance-Analytics)
